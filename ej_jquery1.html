@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muestrario de Eventos jQuery</title>
+    <link rel="stylesheet" href="./assests/css/style_jq.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+</head>
+<body>
+
+    <h1>🎪 El Gran Muestrario de jQuery</h1>
+    <p style="text-align: center; color: #7f8c8d;">Baja por la página para interactuar con cada evento en tiempo real.</p>
+
+    <div class="Muestrario-container">
+
+        <!-- 1. EVENTO CLICK -->
+        <div class="seccion-ejemplo">
+            <h3>1. Evento: .click() / .toggle()</h3>
+            <button id="boton-menu">☰ Abrir / Cerrar Menú Lateral</button>
+            <nav id="menu-lateral" style="display:none; background: #f9f9f9; padding: 15px; margin-top: 10px; border-left: 4px solid #3498db;">
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li><a href="#" style="text-decoration: none; color: #333;">🏠 Inicio</a></li>
+                    <li><a href="#" style="text-decoration: none; color: #333;">👤 Perfil</a></li>
+                    <li><a href="#" style="text-decoration: none; color: #333;">⚙️ Configuración</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- 2. EVENTO SUBMIT -->
+        <div class="seccion-ejemplo">
+            <h3>2. Evento: .submit() (Validación)</h3>
+            <form id="formulario-registro">
+                <label>
+                    <input type="checkbox" id="check-terminos" style="width: auto; margin-right: 10px;"> Acepto los términos y condiciones de la web
+                </label>
+                <br><br>
+                <button type="submit">Enviar Formulario</button>
+            </form>
+        </div>
+
+        <!-- 3. EVENTO KEYUP -->
+        <div class="seccion-ejemplo">
+            <h3>3. Evento: .keyup() (Contador de letras)</h3>
+            <label for="cuadro-comentario">Escribe una reseña breve:</label>
+            <textarea id="cuadro-comentario" maxlength="200" rows="3" placeholder="Escribe algo aquí..."></textarea>
+            <div id="contador" style="text-align: right; font-size: 13px; color: #7f8c8d; margin-top: 5px;">0 / 200 caracteres</div>
+        </div>
+
+        <!-- 4. EVENTO CHANGE -->
+        <div class="seccion-ejemplo">
+            <h3>4. Evento: .change() (Detector de cambios)</h3>
+            <label for="selector-pais">Selecciona tu país de origen:</label>
+            <select id="selector-pais">
+                <option value="">-- Elige un país --</option>
+                <option value="chile">Chile</option>
+                <option value="mexico">México</option>
+            </select>
+            <div style="margin-top: 15px; display: flex; gap: 10px; align-items: center;">
+                <span id="prefijo-telefonico" style="background: #eee; padding: 8px 12px; border-radius: 4px; font-weight: bold;">--</span>
+                <input type="tel" placeholder="Ingresa tu número móvil" style="margin-top: 0;">
+            </div>
+        </div>
+
+        <!-- 5. EVENTOS MOUSEENTER Y MOUSELEAVE -->
+        <div class="seccion-ejemplo">
+            <h3>5. Eventos: .mouseenter() y .mouseleave()</h3>
+            <p>Pasa el cursor por encima del producto:</p>
+            <div class="tarjeta-producto">
+                <img src="https://picsum.photos" alt="Producto Aleatorio" style="border-radius: 4px;">
+                <h4 style="margin: 10px 0 5px 0;">Zapatillas Deportivas</h4>
+                <span style="color: #27ae60; font-weight: bold;">$59.900</span>
+            </div>
+        </div>
+
+        <!-- 6. EVENTOS FOCUS Y BLUR -->
+        <div class="seccion-ejemplo">
+            <h3>6. Eventos: .focus() y .blur() (Ayuda visual)</h3>
+            <label for="input-password">Crea una contraseña segura:</label>
+            <input type="password" id="input-password" placeholder="Haz clic dentro del campo...">
+            <small id="mensaje-ayuda" style="color: #e67e22; display: block; margin-top: 5px; height: 15px; font-weight: bold;"></small>
+        </div>
+
+        <!-- Espacio extra abajo para obligar a que la página tenga barra de scroll y probar el evento final -->
+        <div style="margin-top: 50px; text-align: center; color: #95a5a6;">
+            <p>👇 Sigue bajando para activar el botón de "Volver arriba" 👇</p>
+            <div style="height: 400px;"></div>
+        </div>
+
+    </div>
+
+    <!-- 7. EVENTO SCROLL (BOTÓN FLOTANTE) -->
+    <button id="btn-subir">▲ Volver Arriba</button>
+
+
+    <!-- ==================== SCRIPTS ==================== -->
+    
+    <!-- PASO 1: Enlazamos tu archivo jQuery local -->
+    <script src="./assests/js/jquery1.js"></script>
+
+   
+    
+
+</body>
+</html>
